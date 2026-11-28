@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "ang-unang-parol-isang-kuwentong-pamasko-little-lamb-stories",
+      "title": "Ang Unang Parol ✨ | Isang Kuwentong Pamasko | Little Lamb Stories",
+      "youtubeId": "AxGmMFiOfPU",
+      "duration": "1:38",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Gumawa ng kauna-unahang parol sina Raya, Liam at Jayden kasama sina Mommy at Daddy. 🌟 Pero nang mapansin ni Jayden na madilim ang bahay ni Lola Nena sa kabilang kalye, may naisip si Raya: isabit ang parol kung saan makikita ito ni Lola. Raya, Liam and Jayden make their very firs",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-11-28T13:23:23Z"
+    },
+    {
       "id": "ang-alamat-ng-niyog-isang-kuwento-ng-pagmamahal-at-sakripisyo-little-l",
       "title": "ANG ALAMAT NG NIYOG 🥥✨ | Isang Kuwento ng Pagmamahal at Sakripisyo | Little Lamb Stories",
       "youtubeId": "iH_XLvW1zIc",
