@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "5-paraan-para-maging-mabuting-bisita-sa-handaan-maghanda-tayo-little-l",
+      "title": "5 Paraan Para Maging Mabuting Bisita sa Handaan 🎄 | Maghanda Tayo | Little Lamb Stories #shorts",
+      "youtubeId": "TRCvpvSX-FI",
+      "duration": "1:00",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Pupunta kayo sa handaan ngayong Pasko? 🎄 Panoorin kung paano nag-practice sina Raya, Liam at Jayden kasama sina Mommy at Daddy bago pumunta kina Lola! 5 paraan para maging mabuting bisita: 1️⃣ Magmano at bumati 2️⃣ Maghintay ng turn sa pila 3️⃣ Kaunti muna ang kuha 4️⃣ Magsabi n",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-01T10:35:08Z"
+    },
+    {
       "id": "ang-unang-parol-isang-kuwentong-pamasko-little-lamb-stories",
       "title": "Ang Unang Parol ✨ | Isang Kuwentong Pamasko | Little Lamb Stories",
       "youtubeId": "AxGmMFiOfPU",
