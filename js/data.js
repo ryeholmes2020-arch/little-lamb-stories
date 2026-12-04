@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "liam-s-own-carol-ang-sariling-awit-ni-liam-isang-kuwentong-pamasko-lit",
+      "title": "Liam's Own Carol 🎶 | Ang Sariling Awit ni Liam | Isang Kuwentong Pamasko | Little Lamb Stories",
+      "youtubeId": "Us0weih4ECo",
+      "duration": "1:38",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Nag-eensayo ng kanta para sa Noche Buena sina Raya, Liam at Jayden kasama sina Mommy at Daddy. 🎄 Pero masyadong malakas para kay Liam, kaya gusto niyang matutunan ang kanta sa sarili niyang paraan. Hihintayin kaya siya ng pamilya? Raya, Liam and Jayden practice a Christmas song ",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-04T10:57:45Z"
+    },
+    {
       "id": "5-paraan-para-maging-mabuting-bisita-sa-handaan-maghanda-tayo-little-l",
       "title": "5 Paraan Para Maging Mabuting Bisita sa Handaan 🎄 | Maghanda Tayo | Little Lamb Stories #shorts",
       "youtubeId": "TRCvpvSX-FI",
