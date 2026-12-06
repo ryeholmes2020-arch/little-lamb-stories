@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "bakit-may-ilaw-sa-pasko-why-are-there-lights-at-christmas-isang-kuwent",
+      "title": "Bakit May Ilaw sa Pasko? ✨ | Why Are There Lights at Christmas? | Isang Kuwentong Pamasko",
+      "youtubeId": "IP7YoIxbeM0",
+      "duration": "1:36",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Habang nagsasabit ng Christmas lights, nagtanong si Jayden: \"Daddy, bakit po may ilaw tuwing Pasko?\" 🎄 Sama-samang sumagot ang pamilya: ang bituin noong unang Pasko, ang pag-asa, at ang masayang pagsalubong. At may natutunan pa sila: puwede rin tayong maging ilaw sa iba! While h",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-06T10:37:35Z"
+    },
+    {
       "id": "liam-s-own-carol-ang-sariling-awit-ni-liam-isang-kuwentong-pamasko-lit",
       "title": "Liam's Own Carol 🎶 | Ang Sariling Awit ni Liam | Isang Kuwentong Pamasko | Little Lamb Stories",
       "youtubeId": "Us0weih4ECo",
