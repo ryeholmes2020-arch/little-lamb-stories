@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "si-maxie-at-ang-medyas-ligpit-pagkatapos-gamitin-little-lamb-stories-s",
+      "title": "Si Maxie at ang Medyas! 🐕 | Ligpit Pagkatapos Gamitin | Little Lamb Stories #shorts",
+      "youtubeId": "Fc3r7hrNsMo",
+      "duration": "0:41",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Si Maxie at ang medyas! 🐕 May naiwang medyas si Jayden sa sahig, at masayang kinuha ito ni Maxie! May aral sina Jayden at Mommy: ligpit pagkatapos gamitin. Jayden leaves a sock on the floor and Maxie happily \"borrows\" it! Mommy reminds him that things left lying around are easy ",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-08T10:31:24Z"
+    },
+    {
       "id": "bakit-may-ilaw-sa-pasko-why-are-there-lights-at-christmas-isang-kuwent",
       "title": "Bakit May Ilaw sa Pasko? ✨ | Why Are There Lights at Christmas? | Isang Kuwentong Pamasko",
       "youtubeId": "IP7YoIxbeM0",
