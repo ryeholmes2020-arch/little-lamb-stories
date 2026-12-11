@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "ang-alamat-ng-makahiya-the-legend-of-the-shy-plant-kuwentong-pambata-l",
+      "title": "Ang Alamat ng Makahiya 🌿 | The Legend of the Shy Plant | Kuwentong Pambata | Little Lamb Stories",
+      "youtubeId": "tkcXU6qFI_s",
+      "duration": "1:45",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Pagkatapos ng ulan, nakilala nina Liam, Raya at Jayden si Sari, isang mapagmataas na diwata ng hardin na ayaw magbahagi ng araw. 🌿 Paano kaya siya naging makahiya, ang halamang tumitiklop kapag hinawakan? After the rain, Liam, Raya and Jayden meet Sari, a proud garden spirit who",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-11T11:00:00Z"
+    },
+    {
       "id": "si-maxie-at-ang-medyas-ligpit-pagkatapos-gamitin-little-lamb-stories-s",
       "title": "Si Maxie at ang Medyas! 🐕 | Ligpit Pagkatapos Gamitin | Little Lamb Stories #shorts",
       "youtubeId": "Fc3r7hrNsMo",
