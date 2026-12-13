@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "palit-palit-tayo-let-s-take-turns-kuwentong-pambata-little-lamb-storie",
+      "title": "Palit-Palit Tayo! 🔴 | Let's Take Turns | Kuwentong Pambata | Little Lamb Stories",
+      "youtubeId": "oaPzqeaRDuY",
+      "duration": "1:33",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Naglalaro ng bola sina Liam, Raya at Jayden sa bakuran, pero ayaw munang ipasa ni Jayden ang bola! 🔴 Matututo kaya siyang magbigay ng turn? Liam, Raya and Jayden play catch in the backyard, but Jayden doesn't want to pass the ball. With his siblings' kind words (and a patient Ma",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-13T10:55:22Z"
+    },
+    {
       "id": "ang-alamat-ng-makahiya-the-legend-of-the-shy-plant-kuwentong-pambata-l",
       "title": "Ang Alamat ng Makahiya 🌿 | The Legend of the Shy Plant | Kuwentong Pambata | Little Lamb Stories",
       "youtubeId": "tkcXU6qFI_s",
