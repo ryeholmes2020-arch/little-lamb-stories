@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "may-mumo-ka-jayden-magsabi-ng-totoo-little-lamb-stories-shorts",
+      "title": "May Mumo Ka, Jayden! 🍞 | Magsabi ng Totoo | Little Lamb Stories #shorts",
+      "youtubeId": "5lqoYpGJqFQ",
+      "duration": "0:51",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "May nawawalang pandesal sa basket! 🍞 Sino kaya ang kumuha? Si Jayden, na may mumo pa sa baba! A pandesal goes missing and Jayden says Maxie did it, but there are crumbs on his chin! With Daddy's gentle questions, Jayden owns up, says sorry, and learns that telling the truth feel",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-16T04:37:16Z"
+    },
+    {
       "id": "palit-palit-tayo-let-s-take-turns-kuwentong-pambata-little-lamb-storie",
       "title": "Palit-Palit Tayo! 🔴 | Let's Take Turns | Kuwentong Pambata | Little Lamb Stories",
       "youtubeId": "oaPzqeaRDuY",
