@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "ang-mapa-ng-kayamanan-subukan-ulit-kuwentong-pambata-little-lamb-stori",
+      "title": "Ang Mapa ng Kayamanan 🗺️ | Subukan Ulit! | Kuwentong Pambata | Little Lamb Stories",
+      "youtubeId": "V4Xw05mkttM",
+      "duration": "1:34",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "May mapa ng kayamanan sa dalampasigan! 🗺️🐚 Hindi agad nahanap nina Liam, Raya at Jayden ang kayamanan, pero hindi sila sumuko! Mommy hides a treasure on the beach and gives Liam, Raya and Jayden a hand-drawn map. Jayden's shortcut leads to an empty hole and he wants to quit, bu",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-18T10:36:03Z"
+    },
+    {
       "id": "may-mumo-ka-jayden-magsabi-ng-totoo-little-lamb-stories-shorts",
       "title": "May Mumo Ka, Jayden! 🍞 | Magsabi ng Totoo | Little Lamb Stories #shorts",
       "youtubeId": "5lqoYpGJqFQ",
