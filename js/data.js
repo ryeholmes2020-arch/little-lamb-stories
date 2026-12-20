@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "ang-alamat-ng-bahaghari-the-legend-of-the-rainbow-filipino-folktale-li",
+      "title": "Ang Alamat ng Bahaghari 🌈 | The Legend of the Rainbow | Filipino Folktale | Little Lamb Stories",
+      "youtubeId": "4w_wFKPByOk",
+      "duration": "1:33",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Paano nga ba nagkaroon ng bahaghari? 🌈 Pagkatapos ng ulan, nakilala nina Liam, Raya at Jayden si Sinta, ang naghahabi ng bahaghari, na nawalan ng kulay ang mga sinulid. After a sun-shower, Liam, Raya and Jayden find a pale shimmering thread and meet Sinta, the rainbow weaver, wh",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-20T10:31:54Z"
+    },
+    {
       "id": "ang-mapa-ng-kayamanan-subukan-ulit-kuwentong-pambata-little-lamb-stori",
       "title": "Ang Mapa ng Kayamanan 🗺️ | Subukan Ulit! | Kuwentong Pambata | Little Lamb Stories",
       "youtubeId": "V4Xw05mkttM",
