@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "puto-bumbong-ni-mama-mama-s-puto-bumbong-christmas-family-story-little",
+      "title": "Puto Bumbong ni Mama 💜 | Mama's Puto Bumbong | Christmas Family Story | Little Lamb Stories",
+      "youtubeId": "fc2a9IKI9vw",
+      "duration": "1:35",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Bakit kailangan pang maghintay bago tikman ang puto bumbong? 💜 Isang umaga ng Pasko, tinuruan ni Mama sina Liam, Raya at Jayden kung paano gumawa ng puto bumbong, tulad ng turo ni Lola. Hindi makapaghintay si Jayden, pero tinulungan siya ni Raya na maging matiisin. Nang maluto n",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-27T15:11:00Z"
+    },
+    {
       "id": "ang-alamat-ng-bahaghari-the-legend-of-the-rainbow-filipino-folktale-li",
       "title": "Ang Alamat ng Bahaghari 🌈 | The Legend of the Rainbow | Filipino Folktale | Little Lamb Stories",
       "youtubeId": "4w_wFKPByOk",
