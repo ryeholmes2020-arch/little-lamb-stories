@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "little-lamb-joke-time-yakap-pasko-pinoy-jokes-for-kids-littlelambjoket",
+      "title": "Little Lamb Joke Time! 😂 (YAKAP?!) | Pasko Pinoy Jokes for Kids #LittleLambJokeTime #Shorts",
+      "youtubeId": "x7FKBgqlX8g",
+      "duration": "0:43",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Merry Christmas, mga kaibigan! It's Joke Time! 🎄😂 Ano kaya ang pinakamagandang regalo na hindi kailangang ibalot? Welcome to LITTLE LAMB JOKE TIME! 🐑🎤 Corny, wholesome Pinoy Pasko jokes kasama sina Mommy, Liam, Raya at Jayden! Alin ang pinakanakakatawang joke? Comment below! ",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-28T06:53:18Z"
+    },
+    {
       "id": "isang-upuan-para-kay-lolo-a-seat-for-lolo-christmas-family-story-littl",
       "title": "Isang Upuan para kay Lolo 🪑 | A Seat for Lolo | Christmas Family Story | Little Lamb Stories",
       "youtubeId": "MzKUe9vy3Fk",
