@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "isang-upuan-para-kay-lolo-a-seat-for-lolo-christmas-family-story-littl",
+      "title": "Isang Upuan para kay Lolo 🪑 | A Seat for Lolo | Christmas Family Story | Little Lamb Stories",
+      "youtubeId": "MzKUe9vy3Fk",
+      "duration": "1:32",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Para kanino ang upuan sa dulo ng mesa? 🎄 Habang inihahanda ang handa sa Pasko, inilaan nina Liam, Raya at Jayden ang upuan para kay Lolo, at hinintay nila siyang maserbhan bago sila kumain. While the family sets the Christmas Eve table, Liam wants the chair at the end. Raya remi",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-28T02:54:31Z"
+    },
+    {
       "id": "puto-bumbong-ni-mama-mama-s-puto-bumbong-christmas-family-story-little",
       "title": "Puto Bumbong ni Mama 💜 | Mama's Puto Bumbong | Christmas Family Story | Little Lamb Stories",
       "youtubeId": "fc2a9IKI9vw",
