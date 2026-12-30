@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "ako-na-ang-magdadala-okay-lang-humingi-ng-tulong-little-lamb-stories-s",
+      "title": "Ako Na ang Magdadala! 🧺 | Okay Lang Humingi ng Tulong | Little Lamb Stories #shorts",
+      "youtubeId": "zzcSNDL_4R8",
+      "duration": "0:42",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "\"Ako na ang magdadala! Kaya ko 'to!\" 🧺 Sabi ni Jayden, gusto niyang buhatin mag-isa ang malaking basket ng labada. Pero nang gumalaw-galaw ito at may nahulog na damit, natutunan niyang okay lang humingi ng tulong. \"I'll carry it! I can do it!\" Jayden wants to carry the big laund",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-30T02:57:05Z"
+    },
+    {
       "id": "little-lamb-joke-time-yakap-pasko-pinoy-jokes-for-kids-littlelambjoket",
       "title": "Little Lamb Joke Time! 😂 (YAKAP?!) | Pasko Pinoy Jokes for Kids #LittleLambJokeTime #Shorts",
       "youtubeId": "x7FKBgqlX8g",
