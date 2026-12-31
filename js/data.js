@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "little-lamb-joke-time-bilog-new-year-pinoy-jokes-for-kids-littlelambjo",
+      "title": "Little Lamb Joke Time! 😂 (BILOG?!) | New Year Pinoy Jokes for Kids #LittleLambJokeTime #Shorts",
+      "youtubeId": "XtTaZ8fANO4",
+      "duration": "0:33",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Happy New Year, mga kaibigan! It's Joke Time! Bakit daw tayo naglalagay ng bilog na prutas sa Media Noche? Welcome to LITTLE LAMB JOKE TIME! Corny, wholesome Pinoy New Year jokes kasama sina Mommy, Liam, Raya at Jayden! Alin ang pinakanakakatawang joke? Comment below! Maligayang ",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-31T10:40:07Z"
+    },
+    {
       "id": "ako-na-ang-magdadala-okay-lang-humingi-ng-tulong-little-lamb-stories-s",
       "title": "Ako Na ang Magdadala! 🧺 | Okay Lang Humingi ng Tulong | Little Lamb Stories #shorts",
       "youtubeId": "zzcSNDL_4R8",
