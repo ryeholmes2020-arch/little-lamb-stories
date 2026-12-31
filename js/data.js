@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "manigong-bagong-taon-media-noche-with-the-little-lamb-family-shorts",
+      "title": "Manigong Bagong Taon! 🎆 Media Noche with the Little Lamb Family #Shorts",
+      "youtubeId": "IJbDAzZkdV8",
+      "duration": "0:30",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Manigong Bagong Taon mula sa Little Lamb family! 🎆💛 Sama-samang nagsasaya sina Mama Jenny, Daddy RJ, Liam, Raya, at Jayden sa Media Noche. May torotot, bilog na prutas, countdown, fireworks, at isang malaking family hug para salubungin ang 2027. Welcome the new year with the Li",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2026-12-31T14:35:56Z"
+    },
+    {
       "id": "little-lamb-joke-time-bilog-new-year-pinoy-jokes-for-kids-littlelambjo",
       "title": "Little Lamb Joke Time! 😂 (BILOG?!) | New Year Pinoy Jokes for Kids #LittleLambJokeTime #Shorts",
       "youtubeId": "XtTaZ8fANO4",
