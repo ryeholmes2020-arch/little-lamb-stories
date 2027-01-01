@@ -30,6 +30,24 @@ window.LLS = {
   ],
   "episodes": [
     {
+      "id": "pangako-sa-bagong-taon-a-new-year-s-promise-family-story-little-lamb-s",
+      "title": "Pangako sa Bagong Taon 🌟 | A New Year's Promise | Family Story | Little Lamb Stories",
+      "youtubeId": "zZ-3XE-RMY4",
+      "duration": "1:38",
+      "audience": "kids",
+      "madeForKids": true,
+      "selfDeclaredMadeForKids": false,
+      "categories": [
+        "stories"
+      ],
+      "values": [
+        "Family"
+      ],
+      "synopsis": "Ano ang pangako mo sa pamilya mo ngayong bagong taon? 🌟 Sa unang araw ng bagong taon, nagtanong si Daddy kina Liam, Raya at Jayden kung ano ang pangako nila sa isa't isa. Nangako si Liam na tutulungan si Mama sa gawaing-bahay, nangako si Raya na magbabahagi at magiging mabait sa",
+      "question": "What did this story make you think about?",
+      "uploadDate": "2027-01-01T11:00:03Z"
+    },
+    {
       "id": "manigong-bagong-taon-media-noche-with-the-little-lamb-family-shorts",
       "title": "Manigong Bagong Taon! 🎆 Media Noche with the Little Lamb Family #Shorts",
       "youtubeId": "IJbDAzZkdV8",
